@@ -6,7 +6,7 @@ import Header from "../Header/Header";
 import Review from "../Review/Review";
 import Reviews from "../Reviews/Reviews";
 import AboutMe from "../AboutMe/AboutMe";
-import AboutUs from "../AboutUs/AboutUs";
+import AboutUs from "../AboutUS/AboutUs";
 import Contact from "../AboutMe/Contact";
 import Hobbies from "../AboutMe/Hobbies";
 import MyStory from "../AboutMe/MyStory";
